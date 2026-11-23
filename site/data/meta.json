@@ -1,49 +1,49 @@
 {
- "updated": "2026-11-16 15:42 UTC",
+ "updated": "2026-11-23 18:00 UTC",
  "source": "English Wikipedia battle infoboxes",
- "battles": 13004,
- "generals": 19326,
- "with_strengths": 6654,
+ "battles": 13012,
+ "generals": 19331,
+ "with_strengths": 6659,
  "model": {
-  "b": 0.1206,
+  "b": 0.1228,
   "se": 0.0184,
-  "n": 6654,
+  "n": 6659,
   "calibration": [
    {
     "ratio": "1–1.25×",
-    "n": 1255,
+    "n": 1257,
     "observed": 0.505,
     "model": 0.503
    },
    {
     "ratio": "1.25–1.5×",
-    "n": 752,
-    "observed": 0.539,
-    "model": 0.509
+    "n": 751,
+    "observed": 0.538,
+    "model": 0.51
    },
    {
     "ratio": "1.5–2×",
-    "n": 1054,
+    "n": 1055,
     "observed": 0.55,
     "model": 0.517
    },
    {
     "ratio": "2–3×",
-    "n": 1216,
-    "observed": 0.512,
+    "n": 1215,
+    "observed": 0.511,
     "model": 0.527
    },
    {
     "ratio": "3–5×",
     "n": 1015,
-    "observed": 0.541,
+    "observed": 0.542,
     "model": 0.541
    },
    {
     "ratio": "5–20×",
-    "n": 1539,
-    "observed": 0.571,
-    "model": 0.569
+    "n": 1543,
+    "observed": 0.573,
+    "model": 0.57
    }
   ]
  },
@@ -61,11 +61,11 @@
   },
   {
    "name": "Arthur Wellesley, 1st Duke of Wellington",
-   "war": 16.45
+   "war": 16.44
   },
   {
    "name": "Khalid ibn al-Walid",
-   "war": 15.38
+   "war": 15.39
   },
   {
    "name": "Karl Dönitz",
@@ -77,11 +77,11 @@
   },
   {
    "name": "Bernard Montgomery",
-   "war": 14.16
+   "war": 14.15
   },
   {
    "name": "André Masséna",
-   "war": 12.99
+   "war": 12.98
   },
   {
    "name": "Mehmed II",
@@ -93,7 +93,7 @@
   },
   {
    "name": "Ivan Sirko",
-   "war": 12.27
+   "war": 12.28
   }
  ]
 }
