@@ -1,47 +1,47 @@
 {
- "updated": "2026-11-23 18:00 UTC",
+ "updated": "2026-11-30 19:03 UTC",
  "source": "English Wikipedia battle infoboxes",
- "battles": 13012,
- "generals": 19331,
- "with_strengths": 6659,
+ "battles": 13023,
+ "generals": 19359,
+ "with_strengths": 6662,
  "model": {
-  "b": 0.1228,
+  "b": 0.1233,
   "se": 0.0184,
-  "n": 6659,
+  "n": 6662,
   "calibration": [
    {
     "ratio": "1–1.25×",
-    "n": 1257,
+    "n": 1256,
     "observed": 0.505,
     "model": 0.503
    },
    {
     "ratio": "1.25–1.5×",
-    "n": 751,
-    "observed": 0.538,
+    "n": 753,
+    "observed": 0.539,
     "model": 0.51
    },
    {
     "ratio": "1.5–2×",
-    "n": 1055,
+    "n": 1057,
     "observed": 0.55,
     "model": 0.517
    },
    {
     "ratio": "2–3×",
-    "n": 1215,
-    "observed": 0.511,
-    "model": 0.527
+    "n": 1212,
+    "observed": 0.512,
+    "model": 0.528
    },
    {
     "ratio": "3–5×",
-    "n": 1015,
+    "n": 1017,
     "observed": 0.542,
-    "model": 0.541
+    "model": 0.542
    },
    {
     "ratio": "5–20×",
-    "n": 1543,
+    "n": 1544,
     "observed": 0.573,
     "model": 0.57
    }
@@ -61,7 +61,7 @@
   },
   {
    "name": "Arthur Wellesley, 1st Duke of Wellington",
-   "war": 16.44
+   "war": 16.43
   },
   {
    "name": "Khalid ibn al-Walid",
@@ -85,7 +85,7 @@
   },
   {
    "name": "Mehmed II",
-   "war": 12.6
+   "war": 12.59
   },
   {
    "name": "Edmund Allenby, 1st Viscount Allenby",
