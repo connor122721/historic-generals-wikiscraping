@@ -1,49 +1,49 @@
 {
- "updated": "2026-11-30 19:03 UTC",
+ "updated": "2026-12-07 19:09 UTC",
  "source": "English Wikipedia battle infoboxes",
- "battles": 13023,
- "generals": 19359,
- "with_strengths": 6662,
+ "battles": 13040,
+ "generals": 19385,
+ "with_strengths": 6666,
  "model": {
-  "b": 0.1233,
-  "se": 0.0184,
-  "n": 6662,
+  "b": 0.1237,
+  "se": 0.0183,
+  "n": 6666,
   "calibration": [
    {
     "ratio": "1–1.25×",
-    "n": 1256,
-    "observed": 0.505,
+    "n": 1255,
+    "observed": 0.506,
     "model": 0.503
    },
    {
     "ratio": "1.25–1.5×",
-    "n": 753,
-    "observed": 0.539,
+    "n": 754,
+    "observed": 0.534,
     "model": 0.51
    },
    {
     "ratio": "1.5–2×",
-    "n": 1057,
-    "observed": 0.55,
+    "n": 1058,
+    "observed": 0.551,
     "model": 0.517
    },
    {
     "ratio": "2–3×",
-    "n": 1212,
-    "observed": 0.512,
+    "n": 1210,
+    "observed": 0.514,
     "model": 0.528
    },
    {
     "ratio": "3–5×",
-    "n": 1017,
-    "observed": 0.542,
+    "n": 1022,
+    "observed": 0.541,
     "model": 0.542
    },
    {
     "ratio": "5–20×",
     "n": 1544,
     "observed": 0.573,
-    "model": 0.57
+    "model": 0.571
    }
   ]
  },
@@ -57,7 +57,7 @@
  "top": [
   {
    "name": "Napoleon",
-   "war": 28.44
+   "war": 27.94
   },
   {
    "name": "Arthur Wellesley, 1st Duke of Wellington",
@@ -68,24 +68,24 @@
    "war": 15.39
   },
   {
-   "name": "Karl Dönitz",
-   "war": 14.95
-  },
-  {
    "name": "Douglas Haig, 1st Earl Haig",
    "war": 14.68
+  },
+  {
+   "name": "Karl Dönitz",
+   "war": 14.45
   },
   {
    "name": "Bernard Montgomery",
    "war": 14.15
   },
   {
-   "name": "André Masséna",
-   "war": 12.98
+   "name": "Mehmed II",
+   "war": 13.51
   },
   {
-   "name": "Mehmed II",
-   "war": 12.59
+   "name": "André Masséna",
+   "war": 12.98
   },
   {
    "name": "Edmund Allenby, 1st Viscount Allenby",
